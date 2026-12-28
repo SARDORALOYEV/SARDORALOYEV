@@ -21,6 +21,14 @@ I am an experienced developer and team lead specializing in building high-perfor
 
 ---
 
+## 🌐 Live Projects
+
+* **[Choyhao](https://choyhao.vercel.app)**: free platform for learning Chinese (HSK) in Uzbek
+* **[Nocturne Trips](https://nocturne-trips.vercel.app)**: concept travel website built with Next.js
+* **[Portfolio](https://sardoruz.vercel.app)**
+
+---
+
 ## 🚀 Tech Stack
 
 ### 💻 Frontend Development
