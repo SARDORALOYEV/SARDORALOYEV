@@ -14,7 +14,11 @@ I build web apps, Telegram bots and finance dashboards, and take them from idea 
 | [Nocturne Trips](https://nocturne-trips.vercel.app) | Concept travel website | Next.js, TypeScript |
 | [Portfolio](https://sardoruz.vercel.app) | Personal site in 23 languages | Next.js, TypeScript |
 
-The source code of my projects is private. I'm happy to walk through it on a call.
+## Open source
+
+- [pagepan](https://github.com/SARDORALOYEV/pagepan): turn any web page into a smooth scrolling MP4 or GIF with one command
+
+The source code of the live projects above is private. I'm happy to walk through it on a call.
 
 ## What I work on
 
